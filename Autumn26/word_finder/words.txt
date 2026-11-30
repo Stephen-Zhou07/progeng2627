@@ -1,0 +1,6 @@
+code
+moon
+dog
+cat
+rain
+sun
