@@ -1,0 +1,11 @@
+peach
+watermelon
+tomato
+banana
+apple
+pear
+pineapple
+grape
+orange
+cherry
+strawberry

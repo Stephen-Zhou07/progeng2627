@@ -1,0 +1,7 @@
+apple
+pear
+pineapple
+grape
+orange
+cherry
+strawberry

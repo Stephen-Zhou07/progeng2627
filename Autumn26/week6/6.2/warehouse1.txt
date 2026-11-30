@@ -1,0 +1,6 @@
+apple
+orange
+peach
+watermelon
+tomato
+banana
